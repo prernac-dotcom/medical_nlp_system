@@ -1,0 +1,81 @@
+{
+  "Medical_NLP_Summary": {
+    "Patient_Name": "Jones",
+    "Symptoms": [
+      "Head impact",
+      "Neck pain",
+      "Sleep disturbance",
+      "Back pain"
+    ],
+    "Diagnosis": "Whiplash injury",
+    "Treatment": [
+      "Painkillers"
+    ],
+    "Current_Status": "Occasional backache",
+    "Prognosis": "Full recovery expected within six months"
+  },
+  "Keywords": [
+    {
+      "keyword": "Physician",
+      "score": 0.0141
+    },
+    {
+      "keyword": "Patient",
+      "score": 0.0191
+    },
+    {
+      "keyword": "Good",
+      "score": 0.0936
+    },
+    {
+      "keyword": "accident",
+      "score": 0.0965
+    },
+    {
+      "keyword": "Good morning",
+      "score": 0.1155
+    },
+    {
+      "keyword": "back",
+      "score": 0.1178
+    },
+    {
+      "keyword": "pain",
+      "score": 0.1558
+    },
+    {
+      "keyword": "September",
+      "score": 0.1619
+    },
+    {
+      "keyword": "car",
+      "score": 0.193
+    },
+    {
+      "keyword": "morning",
+      "score": 0.2004
+    }
+  ],
+  "Sentiment_and_Intent": {
+    "Sentiment": "Reassured",
+    "Intent": "Reporting symptoms"
+  },
+  "SOAP_Note": {
+    "Subjective": {
+      "Chief_Complaint": "Neck and back pain following car accident",
+      "History_of_Present_Illness": "Patient involved in rear-end collision on September 1st. Experienced immediate onset of neck and back pain. Initial 4 weeks had severe pain with sleep disturbance requiring regular analgesia. Currently experiencing occasional backaches."
+    },
+    "Objective": {
+      "Physical_Exam": "Full range of motion in cervical and lumbar spine, no tenderness.",
+      "Observations": "Patient appears in normal health, normal gait. No signs of lasting damage."
+    },
+    "Assessment": {
+      "Diagnosis": "Whiplash injury and lower back strain",
+      "Severity": "Mild, improving"
+    },
+    "Plan": {
+      "Treatment": "Continue physiotherapy as needed, use analgesics for pain relief.",
+      "Follow_Up": "Patient to return if pain worsens or persists beyond six months."
+    }
+  }
+}
